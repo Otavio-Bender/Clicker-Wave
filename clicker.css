@@ -1,22 +1,21 @@
-
 body {
     margin: 0;
     height: 100vh;
     display: flex;
-    justify-content: center; /* Centraliza o botão horizontalmente */
-    align-items: center;     /* Centraliza o botão verticalmente */
+    justify-content: center;
+    align-items: center;
     position: relative;
     background-color: antiquewhite;
-    overflow: hidden; /* Evita barras de rolagem estranhas */
+    overflow: hidden;
 }
 
 #divBotao {
-    width: 150px; /* Aumentei um pouco para facilitar o clique */
+    width: 150px;
     height: 150px;
     background-color: black;
     cursor: pointer;
     transition: transform 0.1s ease;
-    z-index: 1; /* Garante que fique visível */
+    z-index: 1;
 }
 
 #barraTopo {
@@ -29,7 +28,8 @@ body {
     z-index: 10;
 }
 
-#pc, #divContador {
+#pc,
+#divContador {
     width: 200px;
     height: 50px;
     background-color: rgb(240, 243, 71);
@@ -40,11 +40,12 @@ body {
     font-family: sans-serif;
     font-weight: bold;
 }
+
 #painelUpgrades {
     position: fixed;
     right: 0;
     top: 0;
-    width: 250px; /* Largura da barra lateral */
+    width: 250px;
     height: 100vh;
     background-color: #f0f0f0;
     border-left: 2px solid #000;
@@ -61,13 +62,13 @@ body {
     cursor: pointer;
     background-color: #fff;
     border: 1px solid #000;
-    transition: transform 0.1s ease; /* Mesma transição do botão principal */
+    transition: transform 0.1s ease;
 }
 
-/* Reutiliza a classe de animação que você já tem */
 .animar-clique {
     transform: scale(0.9) !important;
 }
+
 h3 {
     text-align: center;
     font-size: 24pt;

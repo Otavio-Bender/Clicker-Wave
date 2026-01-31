@@ -1,54 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Clicker Wave</title>
     <link rel="stylesheet" href="clicker.css">
 </head>
+
 <body>
-        <div id="barraTopo">
-    <div id="pc">Poder de clique: 1</div>
-    <div id="divContador">
-    <span id="contador">Contador: 0</span>
+    <!-- Barra superior com informaçõe de cliques e poder do clique-->
+    <div id="barraTopo">
+        <div id="pc">Poder de clique: 1</div>
+        <div id="divContador">
+            <span id="contador">Contador: 0</span>
+        </div>
     </div>
-</div>
-<div id="divBotao" onclick="registrarClique()"></div>
-       <div id="painelUpgrades">
-    <h3>Upgrades</h3>
-    <button id="b1" onclick="comprarUpgrade()"> <strong>Upgrade 1 (Custo: 50)</strong></button> 
-    <p>
-        --- +2 de poder de clique
-    </p> 
-    <button id="b2" onclick="comprarUpgrade2()"><strong>Upgrade 2 (Custo: 400)</strong></button> 
-    <p>
-        --- +5 de poder de clique
-    </p> 
-    <button id="b3" onclick="comprarUpgrade3()"><strong>Upgrade 3 (Custo: 2.000)</strong></button> 
-    <p>
-        --- +10 de poder de clique
-    </p> 
-    <button id="b4" onclick="comprarUpgrade4()"><strong>Upgrade 4 (Custo: 8.000)</strong></button> 
-    <p>
-        --- +20 de poder de clique
-    </p> 
-    <button id="b5" onclick="comprarUpgrade5()"><strong>Upgrade 5 (Custo: 25.000)</strong></button> 
-    <p>
-        --- +50 de poder de clique
-    </p> 
-    <button id="b6" onclick="comprarUpgrade6()"><strong>Upgrade 6 (Custo: 100.000)</strong></button> 
-    <p>
-        --- +100 de poder de clique
-    </p>
-    <button id="b7" onclick="comprarUpgrade7()"><strong>Upgrade 7 (Custo: 1.000)</strong></button> 
-    <p>
-        --- AutoClique(2CPS)
-    </p>
-    <button id="b8" onclick="comprarUpgrade8()"><strong>Upgrade 8 (Custo: 50.000)</strong></button> 
-    <p>
-        --- AutoClique V2 (5CPS)
-    </p>
-</div>
-<script src="clicker.js"></script>  
+    <!-- Botão principal-->
+    <div id="divBotao" onclick="registrarClique()"></div>
+    <!--Barra lateral(painel) com todas as upgrades-->
+    <div id="painelUpgrades">
+        <h3>Upgrades</h3>
+        <button id="b1" onclick="comprarUpgrade()"> <strong>Upgrade 1 (Custo: 50)</strong></button>
+        <p>
+            --- +2 de poder de clique
+        </p>
+        <button id="b2" onclick="comprarUpgrade2()"><strong>Upgrade 2 (Custo: 400)</strong></button>
+        <p>
+            --- +5 de poder de clique
+        </p>
+        <button id="b3" onclick="comprarUpgrade3()"><strong>Upgrade 3 (Custo: 2.000)</strong></button>
+        <p>
+            --- +10 de poder de clique
+        </p>
+        <button id="b4" onclick="comprarUpgrade4()"><strong>Upgrade 4 (Custo: 8.000)</strong></button>
+        <p>
+            --- +20 de poder de clique
+        </p>
+        <button id="b5" onclick="comprarUpgrade5()"><strong>Upgrade 5 (Custo: 25.000)</strong></button>
+        <p>
+            --- +50 de poder de clique
+        </p>
+        <button id="b6" onclick="comprarUpgrade6()"><strong>Upgrade 6 (Custo: 100.000)</strong></button>
+        <p>
+            --- +100 de poder de clique
+        </p>
+        <button id="b7" onclick="comprarUpgrade7()"><strong>Upgrade 7 (Custo: 1.000)</strong></button>
+        <p>
+            --- AutoClique(2CPS)
+        </p>
+        <button id="b8" onclick="comprarUpgrade8()"><strong>Upgrade 8 (Custo: 50.000)</strong></button>
+        <p>
+            --- AutoClique V2 (5CPS)
+        </p>
+    </div>
+    <script src="clicker.js"></script>
 </body>
+
 </html>
